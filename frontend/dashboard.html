@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - AI Resume Evaluator</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <nav class="nav">
+      <strong>AI Resume Evaluator</strong>
+      <div class="nav-links">
+        <span id="welcome"></span>
+        <button id="logout-button" class="button secondary" type="button">Logout</button>
+      </div>
+    </nav>
+
+    <section class="grid two">
+      <form id="evaluation-form" class="card">
+        <h1>Evaluate a resume</h1>
+        <label class="dropzone" id="dropzone">
+          <input id="resume-file" type="file" accept=".pdf,.docx" hidden>
+          <span id="selected-file">Choose PDF or DOCX resume</span>
+        </label>
+        <button id="remove-file" class="text-button" type="button" hidden>Remove file</button>
+        <label>Job description
+          <textarea id="job-description" minlength="20" maxlength="10000" rows="10" required></textarea>
+        </label>
+        <p id="dashboard-message" class="message"></p>
+        <button id="evaluate-button" class="button" type="submit">Evaluate Resume</button>
+      </form>
+
+      <section id="report-section" class="card report">
+        <h1>Evaluation report</h1>
+        <p id="report-placeholder">Upload a resume and enter a job description to begin.</p>
+        <div id="report-content" hidden></div>
+      </section>
+    </section>
+
+    <section class="card">
+      <h2>Evaluation history</h2>
+      <div id="history-list" class="history-list">
+        <p>Loading history...</p>
+      </div>
+    </section>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
