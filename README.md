@@ -47,6 +47,4 @@ The application uses Large Language Models (LLMs) through the Groq API to evalua
 
 The main objective is to build a practical AI-powered application that helps job seekers evaluate their resumes against job descriptions, understand skill gaps, and receive useful suggestions to improve their applications.
 
----
 
-**Project Status:** Development completed. Deployment is planned.
